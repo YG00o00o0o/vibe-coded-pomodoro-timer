@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootScrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E57373">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- ── App Title ── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🍅 Pomodoro Timer"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- ── Theme Selector ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/btnThemeRose"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="Rose"
+                android:textSize="11sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="4dp"
+                android:backgroundTint="#FF6B6B" />
+
+            <Button
+                android:id="@+id/btnThemeSeaFoam"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="Sea Foam"
+                android:textSize="11sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="4dp"
+                android:backgroundTint="#26A69A" />
+
+            <Button
+                android:id="@+id/btnThemeSlate"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="Slate"
+                android:textSize="11sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="4dp"
+                android:backgroundTint="#607D8B" />
+
+            <Button
+                android:id="@+id/btnThemeBlue"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="C. Blue"
+                android:textSize="11sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#1565C0" />
+        </LinearLayout>
+
+        <!-- ── Timer Card ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#33000000"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp">
+
+            <!-- Mode Selector Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="4dp">
+
+                <Button
+                    android:id="@+id/btnPomodoro"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Pomodoro"
+                    android:textSize="11sp"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginEnd="4dp"
+                    android:backgroundTint="#44FFFFFF" />
+
+                <Button
+                    android:id="@+id/btnShortBreak"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Short Break"
+                    android:textSize="11sp"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginEnd="4dp"
+                    android:backgroundTint="#44FFFFFF" />
+
+                <Button
+                    android:id="@+id/btnLongBreak"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Long Break"
+                    android:textSize="11sp"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#44FFFFFF" />
+            </LinearLayout>
+
+            <!-- Timer Display -->
+            <TextView
+                android:id="@+id/tvTimer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="25:00"
+                android:textSize="80sp"
+                android:textStyle="bold"
+                android:fontFamily="monospace"
+                android:textColor="#FFFFFF"
+                android:gravity="center"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="4dp" />
+
+            <!-- Mode Label -->
+            <TextView
+                android:id="@+id/tvMode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Focus Time 🍅"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:gravity="center"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Start / Reset Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/btnStart"
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:text="▶  START"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#E57373"
+                    android:backgroundTint="#FFFFFF"
+                    android:layout_marginEnd="12dp" />
+
+                <Button
+                    android:id="@+id/btnReset"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="↺  Reset"
+                    android:textSize="14sp"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#44FFFFFF" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ── Tasks Section ── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📋  Tasks"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Task Input Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <EditText
+                android:id="@+id/etTask"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:hint="Add a new task…"
+                android:textColor="#222222"
+                android:hintTextColor="#888888"
+                android:background="#FFFFFFFF"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:layout_marginEnd="8dp"
+                android:inputType="text"
+                android:imeOptions="actionDone"
+                android:maxLines="1" />
+
+            <Button
+                android:id="@+id/btnAddTask"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:text="+  Add"
+                android:textStyle="bold"
+                android:textColor="#E57373"
+                android:backgroundTint="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Task List Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#22000000"
+            android:padding="4dp"
+            android:minHeight="60dp"
+            android:layout_marginBottom="12dp">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvTasks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+
+            <!-- Empty state hint -->
+            <TextView
+                android:id="@+id/tvEmptyTasks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No tasks yet — add one above!"
+                android:textColor="#AAFFFFFF"
+                android:gravity="center"
+                android:padding="16dp"
+                android:textSize="14sp"
+                android:visibility="visible" />
+        </LinearLayout>
+
+        <!-- Clear Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="30dp">
+
+            <Button
+                android:id="@+id/btnClearFinished"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="✓ Clear Finished"
+                android:textSize="12sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#44FFFFFF"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btnClearAll"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="✕ Clear All"
+                android:textSize="12sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#44FFFFFF" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
